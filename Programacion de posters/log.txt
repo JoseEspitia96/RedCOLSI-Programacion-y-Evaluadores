@@ -1,0 +1,429 @@
+2026-05-13 11:09:40,090 | INFO | Registro inicializado en C:\Users\Investigador-2\Documents\Proyectos Desarrollo redcolsi\Programacion de posters\log.txt
+2026-05-13 11:09:40,147 | INFO | Se encontraron 189 proyectos para procesar.
+2026-05-13 11:10:38,463 | INFO | Procesando fila 2 | Poster=1 | Título=IMPLEMENTACIÓN DE UN TANQUE AGRÍCOLA INTELIGENTE BASADO EN ESP32 PARA EL MONITOREO DE VARIABLES AMBIENTALES EN CULTIVOS
+2026-05-13 11:12:01,024 | INFO | Fila 2 completada correctamente.
+2026-05-13 11:12:01,024 | INFO | Procesando fila 3 | Poster=2 | Título=MilloChips: Snack saludables a base de millo
+2026-05-13 11:13:40,623 | INFO | Fila 3 completada correctamente.
+2026-05-13 11:13:40,624 | INFO | Procesando fila 4 | Poster=3 | Título=Efecto del nitrógeno y magnesio en el crecimiento y coloración foliar de Anthurium andraeanum
+2026-05-13 11:15:07,798 | INFO | Fila 4 completada correctamente.
+2026-05-13 11:15:07,799 | INFO | Procesando fila 5 | Poster=4 | Título=Implementación de un jardín urbano acorde a las necesidades arquitectónicas del Colegio Adventista del Atlántico “Max Trummer”
+2026-05-13 11:16:49,542 | INFO | Fila 5 completada correctamente.
+2026-05-13 11:16:49,543 | INFO | Procesando fila 6 | Poster=5 | Título=PROTOTIPO DE TRANSFERENCIA DE FLUIDOS POR PRESIÓN MANUAL PARA EL SOPORTE VITAL EN HÁBITATS ESPACIALES Y ENTORNOS DE ESCASEZ ENERGÉTICA
+2026-05-13 11:18:18,226 | INFO | Fila 6 completada correctamente.
+2026-05-13 11:18:18,227 | INFO | Procesando fila 7 | Poster=6 | Título=DISEÑAR ESTRATEGIAS DIDÁCTICAS PARA LA TRANSFORMACIÓN DE RESIDUOS ORGÁNICOS PARA ESTUDIANTES DE 5º EN LA I.E.T FRANCISCO JOSÉ DE CALDAS
+2026-05-13 11:19:38,538 | INFO | Fila 7 completada correctamente.
+2026-05-13 11:19:38,538 | INFO | Procesando fila 8 | Poster=7 | Título=SOSTENIBILIDAD EN ACCIÓN.
+2026-05-13 11:21:00,514 | INFO | Fila 8 completada correctamente.
+2026-05-13 11:21:00,515 | INFO | Procesando fila 9 | Poster=8 | Título=Implementación de un Sistema Hidropónico NFT como Estrategia Pedagógica para el Aprendizaje de la Nutrición en Plantas en Estudiantes de 6° y 7°
+2026-05-13 11:22:28,805 | INFO | Fila 9 completada correctamente.
+2026-05-13 11:22:28,805 | INFO | Procesando fila 10 | Poster=9 | Título=Biocultivos en condiciones análogas a Marte: evaluación del efecto de consorcios microbianos sobre el crecimiento de Vigna unguiculata en un sustrato simulante de regolito marciano.
+2026-05-13 11:24:03,443 | INFO | Fila 10 completada correctamente.
+2026-05-13 11:24:03,443 | INFO | Procesando fila 11 | Poster=10 | Título=Evaluación y caracterización de la biodiversidad de flora y fauna en las zonas verdes del Colegio San José de Barranquilla como estrategia de educación ambiental.
+2026-05-13 11:25:37,291 | INFO | Fila 11 completada correctamente.
+2026-05-13 11:25:37,292 | INFO | Procesando fila 12 | Poster=11 | Título=EFICIENCIA DEL COMPOSTAJE SECO Y DE CAFÉ EN EL CRECIMIENTO DEL TOMATE: COMPARATIVA CON ABONO COMERCIAL Y SUELO NATURA
+2026-05-13 11:26:57,753 | INFO | Fila 12 completada correctamente.
+2026-05-13 11:26:57,753 | INFO | Procesando fila 13 | Poster=12 | Título=Narrativa digital animada Entre el Río y la Ciénaga: La Voz del Mangle como estrategia pedagógica para el fomento de la conciencia ambiental y la protección del ecosistema de manglar en la comunidad educativa del corregimiento de Las Flores, Barranquilla - Atlántico.
+2026-05-13 11:28:41,664 | INFO | Fila 13 completada correctamente.
+2026-05-13 11:28:41,664 | INFO | Procesando fila 14 | Poster=13 | Título=Análisis de la efectividad de pesticidas naturales basados en saberes ancestrales derivados de Allium sativum, Cinnamomum verum, Gliricidia sepium y Syzygium aromaticum en la reducción del daño foliar en cultivos escolares de la IED Hogar Mariano.
+2026-05-13 11:30:18,160 | INFO | Fila 14 completada correctamente.
+2026-05-13 11:30:18,161 | INFO | Procesando fila 15 | Poster=14 | Título=CULTIVOS TRANSGÉNICOS Y SU IMPACTO EN LA ECONOMÍA SUDAMERICANA
+2026-05-13 11:31:43,776 | ERROR | ERROR en fila 15: No se encontró el proyecto en la tabla: CULTIVOS TRANSGÉNICOS Y SU IMPACTO EN LA ECONOMÍA SUDAMERICANA
+Traceback (most recent call last):
+  File "c:\Users\Investigador-2\Documents\Proyectos Desarrollo redcolsi\Programacion de posters\automatizar_redcolsi_vUtil.py", line 341, in main
+    assign_project(page, title, poster)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\Investigador-2\Documents\Proyectos Desarrollo redcolsi\Programacion de posters\automatizar_redcolsi_vUtil.py", line 236, in assign_project
+    raise ValueError(
+        f"No se encontró el proyecto en la tabla: {project_title}")
+ValueError: No se encontró el proyecto en la tabla: CULTIVOS TRANSGÉNICOS Y SU IMPACTO EN LA ECONOMÍA SUDAMERICANA
+2026-05-13 11:31:43,784 | INFO | Procesando fila 16 | Poster=15 | Título=CALDAS ESCRIBE: METACOGNICIÓN PARA UNA ESCRITURA CONSCIENTE.
+2026-05-13 11:33:00,904 | INFO | Fila 16 completada correctamente.
+2026-05-13 11:33:00,904 | INFO | Procesando fila 17 | Poster=16 | Título=LA INFLUENCIA DE LA MUSICA EN LOS JOVENES.
+2026-05-13 11:34:20,189 | INFO | Fila 17 completada correctamente.
+2026-05-13 11:34:20,190 | INFO | Procesando fila 18 | Poster=17 | Título=PONTE EN MIS ZAPATOS: “ACEPTANDO LAS DIFERENCIAS MEJORAMOS LA CONVIVENCIA”.
+2026-05-13 11:35:36,033 | INFO | Fila 18 completada correctamente.
+2026-05-13 11:35:36,033 | INFO | Procesando fila 19 | Poster=18 | Título=COMPETENCIA MATEMÁTICA: UNA TAREA PARA DESCUBRIR, DESCRIBIR Y APRENDER
+2026-05-13 11:36:55,293 | INFO | Fila 19 completada correctamente.
+2026-05-13 11:36:55,293 | INFO | Procesando fila 20 | Poster=19 | Título=NAVEGANDO CON MIS EMOCIONES: UN VIAJE HACÍA LA AUTOCONCIENCIA
+2026-05-13 11:38:13,234 | INFO | Fila 20 completada correctamente.
+2026-05-13 11:38:13,234 | INFO | Procesando fila 21 | Poster=20 | Título=Lumi y Fosky: Una propuesta lúdico-creativa basada en prácticas comunicativas para el fortalecimiento del respeto y la cooperación
+2026-05-13 11:39:30,733 | INFO | Fila 21 completada correctamente.
+2026-05-13 11:39:30,734 | INFO | Procesando fila 22 | Poster=21 | Título=SANA MENTE: UNA ESCUELA QUE CREE EN TÍ.
+2026-05-13 11:40:53,063 | INFO | Fila 22 completada correctamente.
+2026-05-13 11:40:53,064 | INFO | Procesando fila 23 | Poster=22 | Título=El impacto de la inteligencia artificial en el aprendizaje de los estudiantes de 9°, 10° y 11° del Colegio Americano de Barranquilla
+2026-05-13 11:42:21,359 | INFO | Fila 23 completada correctamente.
+2026-05-13 11:42:21,359 | INFO | Procesando fila 24 | Poster=23 | Título=Efectividad de la gamificación en el aprendizaje de la estadística descriptiva en estudiantes de 10 ° del Colegio Americano de Barranquilla.
+2026-05-13 11:43:54,851 | INFO | Fila 24 completada correctamente.
+2026-05-13 11:43:54,851 | INFO | Procesando fila 25 | Poster=24 | Título=Los cuentos como estrategia pedagógica para fortalecer la empatía en estudiantes de cuarto grado
+2026-05-13 11:45:22,537 | INFO | Fila 25 completada correctamente.
+2026-05-13 11:45:22,538 | INFO | Procesando fila 26 | Poster=25 | Título=IMPLEMENTACIÓN DE ESTRATEGIAS BASADAS EN IA PARA EL FORTALECIMIENTO DEL PROYECTO DE BILINGÜISMO EN LA MEDIA VOCACIONAL DEL INSTITUTO LA SALLE BARRANQUILLA
+2026-05-13 11:46:48,743 | INFO | Fila 26 completada correctamente.
+2026-05-13 11:46:48,743 | INFO | Procesando fila 27 | Poster=26 | Título=El desarrollo de competencias mediáticas e informacionales a través del arte audiovisual: Una propuesta educomunicativa en la formación del normalista superior de la ENSSA.
+2026-05-13 11:48:17,829 | INFO | Fila 27 completada correctamente.
+2026-05-13 11:48:17,829 | INFO | Procesando fila 28 | Poster=27 | Título=La lúdica como estrategia mediadora para fortalecer la motricidad fina en los niños de transición 01
+2026-05-13 11:49:46,560 | INFO | Fila 28 completada correctamente.
+2026-05-13 11:49:46,561 | INFO | Procesando fila 29 | Poster=28 | Título=IMPLEMENTACIÓN DE LUZ EN MIS MANOS ADAPTADO AL SISTEMA BRAILLE COMO ESTRATEGIA EN EL PROCESO DE ENSEÑANZA Y APRENDIZAJE DE LA FOTOSÍNTESIS EN ESTUDIANTES CON DISCAPACIDAD VISUAL
+2026-05-13 11:51:19,994 | INFO | Fila 29 completada correctamente.
+2026-05-13 11:51:19,994 | INFO | Procesando fila 30 | Poster=29 | Título=MATH ESCAPE ROOM COMO ESTRATEGIA DE FORTALECIMIENTO DEL PENSAMIENTO LÓGICO MATEMÁTICO EN ESTUDIANTES DE EDUCACIÓN PRIMARIA
+2026-05-13 11:52:51,312 | INFO | Fila 30 completada correctamente.
+2026-05-13 11:52:51,312 | INFO | Procesando fila 31 | Poster=30 | Título=Ansiedad Matemática, Actitudes y Desempeño académico de los estudiantes de bachillerato del Colegio de María Auxiliadora de Barranquilla
+2026-05-13 11:54:26,977 | INFO | Fila 31 completada correctamente.
+2026-05-13 11:54:26,977 | INFO | Procesando fila 32 | Poster=31 | Título=G UA R D IA N E S DEL AHORRO DE ENERGÍA: ESTRATEG IA PEDAGÓGICA INTERDISCIPLINAR, PARA LA ENSEÑANZA DE LAS ENERG IAS ALTERNATIVAS.
+2026-05-13 11:56:05,438 | INFO | Fila 32 completada correctamente.
+2026-05-13 11:56:05,438 | INFO | Procesando fila 33 | Poster=32 | Título=IMPACTO DE LA FORMACIÓN EN LIDERAZGO, CARISMA Y VALORES LASALLISTAS EN EL PROYECTO DE VIDA DE LOS EGRESADOS DEL INSTITUTO LA SALLE DE BARRANQUILLA
+2026-05-13 11:57:42,595 | INFO | Fila 33 completada correctamente.
+2026-05-13 11:57:42,596 | INFO | Procesando fila 34 | Poster=33 | Título=Conocimiento y experiencia de docentes del Colegio de María Auxiliadora sobre Estrategias de enseñanza y Uso de recursos tecnológicos en Educación Inclusiva
+2026-05-13 11:59:17,809 | INFO | Fila 34 completada correctamente.
+2026-05-13 11:59:17,809 | INFO | Procesando fila 35 | Poster=34 | Título=(EERL) “VOCES QUE RENACEN”: DICCIONARIO Y VÍDEO COMO MECANISMO PARA REVALORIZAR LA LENGUAS INDIGENAS WAYUUNAIKI, PALENQUERO Y MOKANÁ
+2026-05-13 12:00:53,065 | INFO | Fila 35 completada correctamente.
+2026-05-13 12:00:53,065 | INFO | Procesando fila 36 | Poster=35 | Título=Fortalecimiento de la inclusión y la convivencia escolar en educación primaria mediante estrategias pedagógicas dirigidas a estudiantes con TDAH
+2026-05-13 12:02:35,390 | INFO | Fila 36 completada correctamente.
+2026-05-13 12:02:35,390 | INFO | Procesando fila 37 | Poster=36 | Título=IMPACTO DE LA MÚSICA EN LA MEMORIA Y EN EL APRENDIZAJE: APLICACIÓN DE RECURSOS MUSICALES COMO HERRAMIENTA DIDÁCTICA EN LA EDUCACIÓN DE PRIMERO Y SEGUNDO GRADO DEL COLEGIO COLÓN.
+2026-05-13 12:04:18,665 | INFO | Fila 37 completada correctamente.
+2026-05-13 12:04:18,665 | INFO | Procesando fila 38 | Poster=37 | Título=Desempeño académico en Matemáticas y Lengua Castellana de estudiantes con diagnóstico y estrategias de inclusión en el Colegio de María Auxiliadora
+2026-05-13 12:06:03,126 | INFO | Fila 38 completada correctamente.
+2026-05-13 12:06:03,126 | INFO | Procesando fila 39 | Poster=38 | Título=La clase de Filosofía: actitudes, percepciones y experiencias de estudiantes de bachillerato del Colegio de María Auxiliadora.
+2026-05-13 12:07:51,065 | INFO | Fila 39 completada correctamente.
+2026-05-13 12:07:51,065 | INFO | Procesando fila 40 | Poster=39 | Título=Diseño de un dispositivo electrónico que permita la comunicación de forma asertiva a personas que nacen con discapacidad de visión y comunicación oral.
+2026-05-13 12:09:38,702 | INFO | Fila 40 completada correctamente.
+2026-05-13 12:09:38,703 | INFO | Procesando fila 41 | Poster=40 | Título=Escritura manual vs digital: La influencia de la toma de apuntes en el desempeño académico de los estudiantes del colegio San José.
+2026-05-13 12:11:23,766 | INFO | Fila 41 completada correctamente.
+2026-05-13 12:11:23,767 | INFO | Procesando fila 42 | Poster=41 | Título=Relación entre el uso de herramientas de inteligencia artificial y el desempeño académico en estudiantes de bachillerato: caso de estudio en el Colegio San José.
+2026-05-13 12:13:02,551 | INFO | Fila 42 completada correctamente.
+2026-05-13 12:13:02,551 | INFO | Procesando fila 43 | Poster=42 | Título=Violencia de género y convivencia escolar en la comunidad afrodescendiente de Luruaco (Atlántico)
+2026-05-13 12:14:54,288 | INFO | Fila 43 completada correctamente.
+2026-05-13 12:14:54,288 | INFO | Procesando fila 44 | Poster=43 | Título=GUÍA DIDÁCTICA PARA LA ENSEÑANZA Y ADAPTACIÓN DE SECUENCIAS DE APRENDIZAJE EN ESTUDIANTES QUE PRESENTAN TEA EN EL INSTITUTO LA SALLE DE BARRANQUILLA
+2026-05-13 12:16:22,608 | INFO | Fila 44 completada correctamente.
+2026-05-13 12:16:22,608 | INFO | Procesando fila 45 | Poster=44 | Título=ESTRATEGIAS DIDÁCTICAS NARRATIVAS PARA SU IMPLEMENTACIÓN EN LA EDUCACIÓN FINANCIERA ESCOLAR
+2026-05-13 12:17:50,025 | INFO | Fila 45 completada correctamente.
+2026-05-13 12:17:50,025 | INFO | Procesando fila 46 | Poster=45 | Título=Influencia del uso de las redes sociales en los procesos de lectura, escritura y convivencia escolar en estudiantes de sexto grado en la Institución Educativa Francisco José de Caldas
+2026-05-13 12:19:23,180 | INFO | Fila 46 completada correctamente.
+2026-05-13 12:19:23,181 | INFO | Procesando fila 47 | Poster=46 | Título=Relación entre el uso de herramientas digitales como la I.A en la resolución de problemas algebraicos en estudiantes de noveno grado.
+2026-05-13 12:20:48,840 | INFO | Fila 47 completada correctamente.
+2026-05-13 12:20:48,840 | INFO | Procesando fila 48 | Poster=47 | Título=Estrategias de Adaptación del Entorno Escolar del CADAT Max Trummer para Responder a las Necesidades de Estudiantes Neurodivergentes en Básica Primaria
+2026-05-13 12:22:17,457 | INFO | Fila 48 completada correctamente.
+2026-05-13 12:22:17,457 | INFO | Procesando fila 49 | Poster=48 | Título=Cohetería experimental como estrategia pedagógica para contribuir con el desarrollo de habilidades espaciales, lógico-matemáticas y de medición en estudiantes de 7° y 8° de la IED Hogar Mariano.
+2026-05-13 12:23:47,663 | INFO | Fila 49 completada correctamente.
+2026-05-13 12:23:47,663 | INFO | Procesando fila 50 | Poster=49 | Título=Diseño e Implementación de un Manual de Laboratorio Sistematizado en Biología para el Fortalecimiento del Pensamiento Científico y el Análisis de Datos en el Componente del Entorno Vivo en los Estudiantes del Colegio Adventista “Max Trummer”
+2026-05-13 12:25:18,754 | INFO | Fila 50 completada correctamente.
+2026-05-13 12:25:18,754 | INFO | Procesando fila 51 | Poster=50 | Título=El herbario vivo y la narración como estrategias pedagógicas para la construcción y valoración de saberes interculturales
+2026-05-13 12:26:59,184 | INFO | Fila 51 completada correctamente.
+2026-05-13 12:26:59,184 | INFO | Procesando fila 52 | Poster=51 | Título=“Misión Movimiento: Exploradores del Juego y la Energía para el desarrollo integral en la dimensión corporal”
+2026-05-13 12:28:37,592 | INFO | Fila 52 completada correctamente.
+2026-05-13 12:28:37,592 | INFO | Procesando fila 53 | Poster=52 | Título=Impacto de las sesiones de estudio estructuradas en la retención de memoria y el rendimiento académico: Un análisis en estudiantes del Colegio Adventista del Atlántico Max Trummer.
+2026-05-13 12:30:10,483 | INFO | Fila 53 completada correctamente.
+2026-05-13 12:30:10,484 | INFO | Procesando fila 54 | Poster=53 | Título=Narrativas digitales como estrategia para la transformación de imaginarios sobre lo rural y el fortalecimiento de la identidad territorial en la Institución Educativa Técnica Agropecuaria de Luruaco.
+2026-05-13 12:31:42,888 | INFO | Fila 54 completada correctamente.
+2026-05-13 12:31:42,888 | INFO | Procesando fila 55 | Poster=54 | Título=CHAIN: “Students Helping Students – A Chain Reaction”. Modelo de mentoría bilingüe basado en aprendizaje lúdico y liderazgo estudiantil.
+2026-05-13 12:33:18,334 | INFO | Fila 55 completada correctamente.
+2026-05-13 12:33:18,335 | INFO | Procesando fila 56 | Poster=55 | Título=CHOI KWANG DO: INNOVACIÓN PARA AUTOCONTROL EMOCIONAL EN LOS ESTUDIANTES CALDISTAS.
+2026-05-13 12:34:57,331 | INFO | Fila 56 completada correctamente.
+2026-05-13 12:34:57,331 | INFO | Procesando fila 57 | Poster=56 | Título=¿Cómo influyen los cambios hormonales en el rendimiento deportivo de las mujeres transgénero en competencias deportivas?
+2026-05-13 12:36:31,292 | ERROR | ERROR en fila 57: No se encontró el proyecto en la tabla: ¿Cómo influyen los cambios hormonales en el rendimiento deportivo de las mujeres transgénero en competencias deportivas?
+Traceback (most recent call last):
+  File "c:\Users\Investigador-2\Documents\Proyectos Desarrollo redcolsi\Programacion de posters\automatizar_redcolsi_vUtil.py", line 341, in main
+    assign_project(page, title, poster)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\Investigador-2\Documents\Proyectos Desarrollo redcolsi\Programacion de posters\automatizar_redcolsi_vUtil.py", line 236, in assign_project
+    raise ValueError(
+        f"No se encontró el proyecto en la tabla: {project_title}")
+ValueError: No se encontró el proyecto en la tabla: ¿Cómo influyen los cambios hormonales en el rendimiento deportivo de las mujeres transgénero en competencias deportivas?
+2026-05-13 12:36:31,308 | INFO | Procesando fila 58 | Poster=57 | Título=IMPACTO DEL ENTRENAMIENTO DEPORTIVO EN LA DISCIPLINA ESCOLAR DE LOS ESTUDIANTES DE 10 Y 11 GRADO DEL COLEGIO COLON
+2026-05-13 12:38:26,503 | INFO | Fila 58 completada correctamente.
+2026-05-13 12:38:26,503 | INFO | Procesando fila 59 | Poster=58 | Título=Un dia eterno: una filosofia basada en el eterno retorno de nietzsche
+2026-05-13 12:40:06,689 | INFO | Fila 59 completada correctamente.
+2026-05-13 12:40:06,689 | INFO | Procesando fila 60 | Poster=59 | Título=Laboratorio virtual basado en marcadores para la comprensión de Física Mecánica en estudiantes de sexto grado
+2026-05-13 12:41:53,796 | INFO | Fila 60 completada correctamente.
+2026-05-13 12:41:53,797 | INFO | Procesando fila 61 | Poster=60 | Título=DISEÑO DE UN COJÍN AUTOMATIZADO PARA MEJORAR LA POSTURA CORPORAL DE LOS ESTUDIANTES DEL INSTITUTO LA SALLE BARRANQUILLA
+2026-05-13 12:43:46,621 | INFO | Fila 61 completada correctamente.
+2026-05-13 12:43:46,621 | INFO | Procesando fila 62 | Poster=61 | Título=LAS TRANSFORMACIONES GEOGRAFICAS DEL TERRITORIO COLOMBIANO Y EL PROYECTO DE NACION
+2026-05-13 12:45:25,316 | INFO | Fila 62 completada correctamente.
+2026-05-13 12:45:25,316 | INFO | Procesando fila 63 | Poster=62 | Título=LAS CONSTITUCIONES EN COLOMBIA Y SUS APORTES A LA FORMACIÓN DE LA NACIONALIDAD
+2026-05-13 12:47:03,965 | INFO | Fila 63 completada correctamente.
+2026-05-13 12:47:03,965 | INFO | Procesando fila 64 | Poster=63 | Título=DESARROLLO DE UN ROBOT DIDÁCTICO ESPACIAL PARA LA EXPLORACIÓN Y CAPTURA DE IMÁGENES EN SUPERFICIES PLANETARIAS SIMULADAS
+2026-05-13 12:48:50,758 | INFO | Fila 64 completada correctamente.
+2026-05-13 12:48:50,758 | INFO | Procesando fila 65 | Poster=64 | Título=PROTOTIPO DE SISTEMA PARA LA RECOLECCIÓN DE RESIDUOS PLÁSTICOS EN ÓRBITA TERRESTRE
+2026-05-13 12:50:32,699 | INFO | Fila 65 completada correctamente.
+2026-05-13 12:50:32,699 | INFO | Procesando fila 66 | Poster=65 | Título=PROTOTIPO TEORICO DE BIODIGESTOR ESPACIAL PARA LA ELABORACION DE MATERIALES A PARTIR DE LOS RESIDUOS ORGANICOS GENERADOS POR LOS ASTRONAUTAS EN LAS NAVES ESPACIALES
+2026-05-13 12:52:14,455 | INFO | Fila 66 completada correctamente.
+2026-05-13 12:52:14,455 | INFO | Procesando fila 67 | Poster=66 | Título=USO DE COHETE EXPERIMENTAL CON INTEGRACIÓN DE SENSORES PARA FOMENTAR COMPETENCIAS CIENTÍFICAS Y AEROESPACIALES.
+2026-05-13 12:53:57,479 | INFO | Fila 67 completada correctamente.
+2026-05-13 12:53:57,480 | INFO | Procesando fila 68 | Poster=67 | Título=Implementación de un sistema de riego inteligente utilizando agua condensada de aires acondicionados para la recuperación de un espacio escolar de la IE San Nicolás de Tolentino.
+2026-05-13 12:55:33,692 | INFO | Fila 68 completada correctamente.
+2026-05-13 12:55:33,692 | INFO | Procesando fila 69 | Poster=68 | Título=SISTEMA “V.E.R.A” (VISUAL EVALUATION OF REACTIVE ANALYSIS) MULTIPLEXADO EN PAPEL PARA EL ANÁLISIS COLORIMÉTRICO DE PH, NITRATOS Y FOSFATOS EN SUELOS MEDIANTE PROCESAMIENTO DE IMÁGENES RGB E INTERPRETACIÓN ASISTIDA POR INTELIGENCIA ARTIFICIAL
+2026-05-13 12:57:12,673 | INFO | Fila 69 completada correctamente.
+2026-05-13 12:57:12,673 | INFO | Procesando fila 70 | Poster=69 | Título=SISTEMA DE COMPOSTAJE AUTOMATIZADO MEDIANTE ARDUINO PARA OPTIMIZAR LAS CONDICIONES FISICOQUÍMICAS EN LA DESCOMPOSICIÓN DE RESIDUOS ORGÁNICOS Y LA PRODUCCIÓN DE ABONO EN LA IED HOGAR MARIANO
+2026-05-13 12:58:37,386 | INFO | Fila 70 completada correctamente.
+2026-05-13 12:58:37,386 | INFO | Procesando fila 71 | Poster=70 | Título=IMPLEMENTACIÓN DE PANELES SOLARES COMO ALTERNATIVA PARA REDUCIR EL CONSUMO ENERGÉTICO EN LA I.E. POLITÉCNICO DE SOLEDAD.
+2026-05-13 13:00:07,703 | INFO | Fila 71 completada correctamente.
+2026-05-13 13:00:07,703 | INFO | Procesando fila 72 | Poster=71 | Título=EVALUACIÓN COMPARATIVA ENTRE PILA DE HIDRÓGENO TIPO PEM Y BATERÍAS RECARGABLES COMO ALTERNATIVAS DE ENERGÍA LIMPIA A ESCALA EXPERIMENTAL
+2026-05-13 13:01:42,033 | INFO | Fila 72 completada correctamente.
+2026-05-13 13:01:42,033 | INFO | Procesando fila 73 | Poster=72 | Título=EVALUACIÓN DE INTEGRACIÓN DE PROTOTIPO PARA LA REUTILIZACIÓN DE AGUAS GRISES EN LOS BAÑOS DE PRIMARIA DEL INSTITUTO LA SALLE BARRANQUILLA.
+2026-05-13 13:03:29,106 | INFO | Fila 73 completada correctamente.
+2026-05-13 13:03:29,107 | INFO | Procesando fila 74 | Poster=73 | Título=DESARROLLO DE UN PROTOTIPO CON SENSORES PARA EL MONITOREO DE VARIABLES AMBIENTALES EN CULTIVOS ESCOLARES.
+2026-05-13 13:05:14,405 | INFO | Fila 74 completada correctamente.
+2026-05-13 13:05:14,405 | INFO | Procesando fila 75 | Poster=74 | Título=Limpieza del Río Magdalena. Plan de Acción para reducir residuos y proteger ecosistemas en el barrio Las Flores, Barranquilla, Atlántico
+2026-05-13 13:07:08,683 | INFO | Fila 75 completada correctamente.
+2026-05-13 13:07:08,684 | INFO | Procesando fila 76 | Poster=75 | Título=SISTEMA PORTÁTIL DE PURIFICACIÓN DE AGUA MEDIANTE ENERGÍA SOLAR PARA LA OPTIMIZACIÓN DE LAS CONDICIONES FISICOQUÍMICAS DEL AGUA EN COMUNIDADES VULNERABLES DEL ATLÁNTICO
+2026-05-13 13:08:46,975 | INFO | Fila 76 completada correctamente.
+2026-05-13 13:08:46,976 | INFO | Procesando fila 77 | Poster=76 | Título=PROTOTIPO DE PRÓTESIS DE MANO DERECHA PARA PERSONAS CON MUÑÓN TRANSCARPIANA ELABORADA CON MATERIALES SOSTENIBLES QUE PERMITE LA REALIZACIÓN DE FUNCIONES BÁSICAS Y GRAFOMOTRICES.
+2026-05-13 13:10:32,208 | INFO | Fila 77 completada correctamente.
+2026-05-13 13:10:32,208 | INFO | Procesando fila 78 | Poster=77 | Título=Análisis del impacto del deterioro vial y alcantarillado en calidad de vida de la comunidad del municipio de Soledad.
+2026-05-13 13:12:13,547 | ERROR | ERROR en fila 78: No se encontró el proyecto en la tabla: Análisis del impacto del deterioro vial y alcantarillado en calidad de vida de la comunidad del municipio de Soledad.
+Traceback (most recent call last):
+  File "c:\Users\Investigador-2\Documents\Proyectos Desarrollo redcolsi\Programacion de posters\automatizar_redcolsi_vUtil.py", line 341, in main
+    assign_project(page, title, poster)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\Investigador-2\Documents\Proyectos Desarrollo redcolsi\Programacion de posters\automatizar_redcolsi_vUtil.py", line 236, in assign_project
+    raise ValueError(
+        f"No se encontró el proyecto en la tabla: {project_title}")
+ValueError: No se encontró el proyecto en la tabla: Análisis del impacto del deterioro vial y alcantarillado en calidad de vida de la comunidad del municipio de Soledad.
+2026-05-13 13:12:13,549 | INFO | Procesando fila 79 | Poster=78 | Título=DISEÑO E IMPLEMENTACIÓN DE UN SISTEMA DE GESTIÓN INTELIGENTE DE RESIDUOS SÓLIDOS MEDIANTE VISIÓN ARTIFICIAL PARA PROMOVER LA SOSTENIBILIDAD AMBIENTAL ESCOLAR
+2026-05-13 13:14:04,216 | INFO | Fila 79 completada correctamente.
+2026-05-13 13:14:04,216 | INFO | Procesando fila 80 | Poster=79 | Título=Desarrollo de un prototipo de ecosistema IOT para el monitoreo de la calidad del agua en cuerpos hídricos en Ponedera Atlántico.
+2026-05-13 13:15:46,811 | INFO | Fila 80 completada correctamente.
+2026-05-13 13:15:46,811 | INFO | Procesando fila 81 | Poster=80 | Título=Desarrollo de un prototipo de ecosistema IOT para el monitoreo de variables climáticas en los cultivos de la isla El Socorro de Ponedera Atlántico.
+2026-05-13 13:17:31,858 | INFO | Fila 81 completada correctamente.
+2026-05-13 13:17:31,859 | INFO | Procesando fila 82 | Poster=81 | Título=DISEÑO INFORMÁTICO DE PÉPTIDO INMUNOGÉNICO PARA EL TRATAMIENTO DE RINITIS ALÉRGICA INDUCIDA POR DERMATOPHAGOIDES PTERONYSSINUS
+2026-05-13 13:19:16,765 | INFO | Fila 82 completada correctamente.
+2026-05-13 13:19:16,766 | INFO | Procesando fila 83 | Poster=82 | Título=Nano for all: Designing a web portal and 3D printed model to explain pH sensitive drug delivery in pancreatic cancer
+2026-05-13 13:21:05,078 | INFO | Fila 83 completada correctamente.
+2026-05-13 13:21:05,078 | INFO | Procesando fila 84 | Poster=83 | Título=PROTOTIPO DE SISTEMA DIGITAL DE INCENTIVOS PARA LA RECOLECCIÓN DE TAPAS PLÁSTICAS CON IMPACTO SOCIAL EN EL INSTITUTO LA SALLE BARRANQUILLA
+2026-05-13 13:22:44,484 | INFO | Fila 84 completada correctamente.
+2026-05-13 13:22:44,484 | INFO | Procesando fila 85 | Poster=84 | Título=SISTEMA PASIVO DE ENFRIAMIENTO EVAPORATIVO DE BAJO COSTO PARA LA OPTIMIZACIÓN DEL CONFORT TÉRMICO EN AULAS ESCOLARES DEL CARIBE COLOMBIANO
+2026-05-13 13:24:18,395 | INFO | Fila 85 completada correctamente.
+2026-05-13 13:24:18,395 | INFO | Procesando fila 86 | Poster=85 | Título=DISEÑO Y DESARROLLO DE UNA PLATAFORMA DE RED SOSTENIBLE QUE BRINDE SERVICIOS INALÁMBRICOS PARA CUBRIR NECESIDADES DE CONECTIVIDAD.
+2026-05-13 13:25:52,808 | INFO | Fila 86 completada correctamente.
+2026-05-13 13:25:52,809 | INFO | Procesando fila 87 | Poster=86 | Título=PROTOTIPO DE ÁRBOL FOTOVOLTAICO BASADO EN DISPOSICIÓN FILOTÁCTICA PARA LA OPTIMIZACIÓN DE LA CAPTACIÓN DE RADIACIÓN SOLAR EN ESPACIOS REDUCIDOS
+2026-05-13 13:27:21,673 | INFO | Fila 87 completada correctamente.
+2026-05-13 13:27:21,673 | INFO | Procesando fila 88 | Poster=87 | Título=SMAI: Sistema de Monitoreo y Alertas de Inundaciones
+2026-05-13 13:28:48,428 | INFO | Fila 88 completada correctamente.
+2026-05-13 13:28:48,428 | INFO | Procesando fila 89 | Poster=88 | Título=Elaboración de platos biodegradables a partir de biomasa residual de Mangifera indica L. como sustituto sostenible a la vajilla de plástico de un solo uso.
+2026-05-13 13:30:13,938 | INFO | Fila 89 completada correctamente.
+2026-05-13 13:30:13,938 | INFO | Procesando fila 90 | Poster=89 | Título=ANÁLISIS DEL USO DEL AGUA COMO FUENTE INDIRECTA DE ENERGÍA MEDIANTE ELECTRÓLISIS PARA EL FUNCIONAMIENTO DE MOTORES
+2026-05-13 13:31:44,038 | INFO | Fila 90 completada correctamente.
+2026-05-13 13:31:44,038 | INFO | Procesando fila 91 | Poster=90 | Título=Análisis fisicoquímico del agua de consumo en hogares de estudiantes residentes en el área de influencia de la IED Hogar Mariano mediante técnicas caseras de bajo costo como herramienta para la identificación de riesgos en su consumo
+2026-05-13 13:33:08,931 | INFO | Fila 91 completada correctamente.
+2026-05-13 13:33:08,932 | INFO | Procesando fila 92 | Poster=91 | Título=Fortalecimiento de la expresión oral mediante el podcast escolar en estudiantes de décimo grado de la modalidad de humanistas
+2026-05-13 13:34:38,819 | INFO | Fila 92 completada correctamente.
+2026-05-13 13:34:38,820 | INFO | Procesando fila 93 | Poster=92 | Título=Cartilla Etnobotánica Bilingüe sobre Morfología Vegetal: Herramienta para la revitalización de la lengua palenquera en la IED Etnoeducativa Paulino Salgado Batata de Barranquilla
+2026-05-13 13:36:17,573 | INFO | Fila 93 completada correctamente.
+2026-05-13 13:36:17,574 | INFO | Procesando fila 94 | Poster=93 | Título=FORTALECIMIENTO DEL PENSAMIENTO CIENTÍFICO EN ESTUDIANTES DE LA INSTITUCIÓN EDUCATIVA FRANCISCO JOSÉ DE CALDAS A TRAVÉS DEL FENÓMENO DE DIFRACCIÓN DE LA LUZ
+2026-05-13 13:37:41,728 | INFO | Fila 94 completada correctamente.
+2026-05-13 13:37:41,728 | INFO | Procesando fila 95 | Poster=94 | Título=Análisis de patrones geométricos y simetría en coreografías de guerreras K-pop
+2026-05-13 13:39:19,468 | INFO | Fila 95 completada correctamente.
+2026-05-13 13:39:19,468 | INFO | Procesando fila 96 | Poster=95 | Título=Presencia de Disruptores Endocrinos en Microplásticos
+2026-05-13 13:40:50,873 | INFO | Fila 96 completada correctamente.
+2026-05-13 13:40:50,873 | INFO | Procesando fila 97 | Poster=96 | Título=CARACTERIZACIÓN ECOLÓGICA Y PROPUESTA DE CONSERVACIÓN DE LA DIVERSIDAD VEGETAL EN EL COLEGIO IDPHU CAMPESTRE BILINGÜE: UN ENFOQUE HACIA LA SOSTENIBILIDAD AMBIENTAL
+2026-05-13 13:42:32,225 | INFO | Fila 97 completada correctamente.
+2026-05-13 13:42:32,226 | INFO | Procesando fila 98 | Poster=97 | Título=De Cuadernos Viejos A Hojas nuevas: Producción De Papel Reciclado En El Colegio Americano
+2026-05-13 13:44:01,439 | INFO | Fila 98 completada correctamente.
+2026-05-13 13:44:01,439 | INFO | Procesando fila 99 | Poster=98 | Título=Construcción y operación de una estación meteorológica automatizada en el Colegio Americano de Barranquilla.
+2026-05-13 13:45:30,546 | INFO | Fila 99 completada correctamente.
+2026-05-13 13:45:30,546 | INFO | Procesando fila 100 | Poster=99 | Título=Guía de aves del Atlántico: amenazas, impactos y acciones escolares y comunitarias
+2026-05-13 13:46:59,145 | INFO | Fila 100 completada correctamente.
+2026-05-13 13:46:59,145 | INFO | Procesando fila 101 | Poster=100 | Título=Evaluación del rendimiento y sostenibilidad de una torre aeropónica de espinaca frente a métodos de cultivo tradicionales
+2026-05-13 13:48:35,353 | INFO | Fila 101 completada correctamente.
+2026-05-13 13:48:35,353 | INFO | Procesando fila 102 | Poster=101 | Título=Estrategias de conservación para fortalecer la convivencia segura entre estudiantes e iguanas en un biocampus escolar
+2026-05-13 13:50:11,836 | INFO | Fila 102 completada correctamente.
+2026-05-13 13:50:11,836 | INFO | Procesando fila 103 | Poster=102 | Título=Prototipo de cortadora manual de botellas PET para la obtención de hilo reciclado y su aprovechamiento en la elaboración de productos de uso cotidiano
+2026-05-13 13:51:37,557 | INFO | Fila 103 completada correctamente.
+2026-05-13 13:51:37,557 | INFO | Procesando fila 104 | Poster=103 | Título=Bolsas que vuelven a la tierra: estudio comparativo del impacto ambiental de bolsas de fécula de maíz y bolsas plásticas de uso común
+2026-05-13 13:53:12,551 | INFO | Fila 104 completada correctamente.
+2026-05-13 13:53:12,552 | INFO | Procesando fila 105 | Poster=104 | Título=Implementación de un biodigestor para la generación de energía a partir de desechos orgánicos en el Politécnico de Soledad
+2026-05-13 13:54:40,028 | INFO | Fila 105 completada correctamente.
+2026-05-13 13:54:40,028 | INFO | Procesando fila 106 | Poster=105 | Título=Implementación de estrategias integrales para la reducción de residuos y vertimientos contaminantes en playas de Puerto Colombia, Atlántico
+2026-05-13 13:56:07,578 | INFO | Fila 106 completada correctamente.
+2026-05-13 13:56:07,578 | INFO | Procesando fila 107 | Poster=106 | Título=PROTOTIPO DE MÁQUINA COMPACTADORA DE BOTELLAS PLÁSTICAS EN EL INSTITUTO LA SALLE BARRANQUILLA
+2026-05-13 13:57:36,290 | INFO | Fila 107 completada correctamente.
+2026-05-13 13:57:36,290 | INFO | Procesando fila 108 | Poster=107 | Título=Estado actual de la Ciénaga de Mallorquín: revisión de afectaciones ambientales y observación de indicadores visibles en zonas cercanas a procesos de urbanización.
+2026-05-13 13:59:05,167 | INFO | Fila 108 completada correctamente.
+2026-05-13 13:59:05,167 | INFO | Procesando fila 109 | Poster=108 | Título=DESARROLLO DE ECO-REPELENTE PARA PREVENIR ENFERMEDADES TRANSMITIDAS POR MOSQUITOS EN POBLACIONES DE BAJOS RECURSOS.
+2026-05-13 14:00:33,648 | INFO | Fila 109 completada correctamente.
+2026-05-13 14:00:33,648 | INFO | Procesando fila 110 | Poster=109 | Título=Jardín Inteligente
+2026-05-13 14:02:02,269 | INFO | Fila 110 completada correctamente.
+2026-05-13 14:02:02,270 | INFO | Procesando fila 111 | Poster=110 | Título=BALDOSAS PIEZOELÉCTRICAS COMO ALTERNATIVA DE ENERGÍA SOSTENIBLE
+2026-05-13 14:03:37,231 | INFO | Fila 111 completada correctamente.
+2026-05-13 14:03:37,231 | INFO | Procesando fila 112 | Poster=111 | Título=Prácticas agroecológicas escolares como estrategia para el fortalecimiento de la conciencia ambiental y la apropiación del territorio en la Institución Educativa Técnica Agropecuaria de Luruaco.
+2026-05-13 14:05:18,018 | INFO | Fila 112 completada correctamente.
+2026-05-13 14:05:18,019 | INFO | Procesando fila 113 | Poster=112 | Título=El efecto del cambio climático en los osos polares en el ártico
+2026-05-13 14:06:45,706 | ERROR | ERROR en fila 113: No se encontró el proyecto en la tabla: El efecto del cambio climático en los osos polares en el ártico
+Traceback (most recent call last):
+  File "c:\Users\Investigador-2\Documents\Proyectos Desarrollo redcolsi\Programacion de posters\automatizar_redcolsi_vUtil.py", line 341, in main
+    assign_project(page, title, poster)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\Investigador-2\Documents\Proyectos Desarrollo redcolsi\Programacion de posters\automatizar_redcolsi_vUtil.py", line 236, in assign_project
+    raise ValueError(
+        f"No se encontró el proyecto en la tabla: {project_title}")
+ValueError: No se encontró el proyecto en la tabla: El efecto del cambio climático en los osos polares en el ártico
+2026-05-13 14:06:45,716 | INFO | Procesando fila 114 | Poster=113 | Título=EcoReto: Estrategia tecnológica para la promoción de hábitos sostenibles en las estudiantes de la Institución Educativa Politécnico de Soledad
+2026-05-13 14:08:23,997 | INFO | Fila 114 completada correctamente.
+2026-05-13 14:08:23,997 | INFO | Procesando fila 115 | Poster=114 | Título=Earth Mission: aplicación gamificada para fortalecer los hábitos ambientales en estudiantes de bachillerato del Politécnico de Soledad
+2026-05-13 14:09:55,455 | INFO | Fila 115 completada correctamente.
+2026-05-13 14:09:55,455 | INFO | Procesando fila 116 | Poster=115 | Título=Implementación de sensores inteligentes y sistemas de predicción con IA para el ahorro de consumo energético en estudiantes de 4° en el IDPHU CAMPESTRE BILINGÜE.
+2026-05-13 14:11:25,288 | INFO | Fila 116 completada correctamente.
+2026-05-13 14:11:25,289 | INFO | Procesando fila 117 | Poster=116 | Título=ESTUDIO DE MICRORESIDUOS EN LA PLAYA DE SANTA VERÓNICA EN EL ATLÁNTICO
+2026-05-13 14:13:02,860 | INFO | Fila 117 completada correctamente.
+2026-05-13 14:13:02,861 | INFO | Procesando fila 118 | Poster=117 | Título=LA NATURALEZA PINTA Y LA INTELIGENCIA ARTIFICIAL IMAGINA” Fase II: Diversidad de plantas y conciencia ambiental.
+2026-05-13 14:14:33,172 | INFO | Fila 118 completada correctamente.
+2026-05-13 14:14:33,172 | INFO | Procesando fila 119 | Poster=118 | Título=Fortalecimiento de la cultura del uso responsable del agua mediante acciones educativas y tecnológicas sostenibles en estudiantes de 3° en el IDPHU CAMPESTRE BILINGÜE.
+2026-05-13 14:16:03,476 | INFO | Fila 119 completada correctamente.
+2026-05-13 14:16:03,476 | INFO | Procesando fila 120 | Poster=119 | Título=Robot Detector de CO₂ y monitoreo de la calidad del aire en los grados de primaria del IDPHU CAMPESTRE BILINGÜE
+2026-05-13 14:17:40,639 | INFO | Fila 120 completada correctamente.
+2026-05-13 14:17:40,640 | INFO | Procesando fila 121 | Poster=120 | Título=Valorización de residuos plásticos mediante la elaboración de llaveros ecológicos en el entorno escolar: un enfoque sostenible.
+2026-05-13 14:19:14,928 | INFO | Fila 121 completada correctamente.
+2026-05-13 14:19:14,928 | INFO | Procesando fila 122 | Poster=121 | Título=Diseño de un prototipo biomimético inspirado en el trupillo (Prosopis juliflora) para la captación y conservación de agua en zonas degradadas del bosque seco tropical del Atlántico
+2026-05-13 14:20:53,599 | INFO | Fila 122 completada correctamente.
+2026-05-13 14:20:53,599 | INFO | Procesando fila 123 | Poster=122 | Título=Estimación del área foliar en plantas del entorno escolar utilizando la técnica de la silueta y análisis de relación con el tamaño de la planta.
+2026-05-13 14:22:32,206 | INFO | Fila 123 completada correctamente.
+2026-05-13 14:22:32,206 | INFO | Procesando fila 124 | Poster=123 | Título=Impermeabilización De Techos Mediante Poliestireno Reciclado: Una Alternativa Económica Y Ambiental
+2026-05-13 14:24:13,498 | INFO | Fila 124 completada correctamente.
+2026-05-13 14:24:13,499 | INFO | Procesando fila 125 | Poster=124 | Título=Fotobiorreactor basado en Elodea canadensis con monitoreo automatizado como prototipo de árbol sintético para la mitigación de gases de efecto invernadero en entornos urbanos con alta afluencia y emisión de CO2
+2026-05-13 14:25:50,415 | INFO | Fila 125 completada correctamente.
+2026-05-13 14:25:50,416 | INFO | Procesando fila 126 | Poster=125 | Título=“Detectives de la naturaleza: uso de la inteligencia artificial para fortalecer el reciclaje y la educación ambiental en el entorno escolar”
+2026-05-13 14:27:30,716 | INFO | Fila 126 completada correctamente.
+2026-05-13 14:27:30,717 | INFO | Procesando fila 127 | Poster=126 | Título=Guardianes de la Laguna: construcción del sentido de pertenencia para el cuidado de la Laguna de Luruaco en estudiantes
+2026-05-13 14:29:12,931 | INFO | Fila 127 completada correctamente.
+2026-05-13 14:29:12,931 | INFO | Procesando fila 128 | Poster=127 | Título=Elaboración de bioplásticos mediante el aprovechamiento de residuos ricos en almidón
+2026-05-13 14:30:51,124 | INFO | Fila 128 completada correctamente.
+2026-05-13 14:30:51,125 | INFO | Procesando fila 129 | Poster=128 | Título=“Transformación de botellas plásticas PET en filamentos reutilizables para la elaboración de productos ecológicos en el entorno escolar”
+2026-05-13 14:32:28,957 | INFO | Fila 129 completada correctamente.
+2026-05-13 14:32:28,957 | INFO | Procesando fila 130 | Poster=129 | Título=ESTUDIO DEL CONSUMO ENERGÉTICO DE INTELIGENCIAS ARTIFICIALES Y SU IMPACTO EN EL AMBIENTE
+2026-05-13 14:34:00,839 | INFO | Fila 130 completada correctamente.
+2026-05-13 14:34:00,840 | INFO | Procesando fila 131 | Poster=130 | Título=Wecre: modelo de emprendimiento sostenible basado en economía circular para la transformación y comercialización de productos reciclados en el entorno escolar.
+2026-05-13 14:35:45,210 | INFO | Fila 131 completada correctamente.
+2026-05-13 14:35:45,210 | INFO | Procesando fila 132 | Poster=131 | Título=KéfirVida: Bebidas Probióticas Naturales con Kéfir de Agua y Leche
+2026-05-13 14:37:20,188 | INFO | Fila 132 completada correctamente.
+2026-05-13 14:37:20,188 | INFO | Procesando fila 133 | Poster=132 | Título=DIVERSIDAD MICROBIANA EN HUELLAS HUMANAS: REVISIÓN DE LA MICROBIOTA PODAL
+2026-05-13 14:38:54,393 | INFO | Fila 133 completada correctamente.
+2026-05-13 14:38:54,393 | INFO | Procesando fila 134 | Poster=133 | Título=¿Por qué hace tanto calor?
+2026-05-13 14:40:26,029 | INFO | Fila 134 completada correctamente.
+2026-05-13 14:40:26,029 | INFO | Procesando fila 135 | Poster=134 | Título=SmartClaw: Desarrollo de un Dispositivo de Asistencia para la Manipulación de Objetos en Personas con Movilidad Reducida mediante Principios de Robótica Educativa
+2026-05-13 14:42:00,336 | INFO | Fila 135 completada correctamente.
+2026-05-13 14:42:00,337 | INFO | Procesando fila 136 | Poster=135 | Título=Dispositivo detector de humo como estrategia tecnológica para el fortalecimiento de la seguridad escolar en el Colegio Eucarístico de la Merced
+2026-05-13 14:43:36,139 | INFO | Fila 136 completada correctamente.
+2026-05-13 14:43:36,139 | INFO | Procesando fila 137 | Poster=136 | Título=Identificación de los trastornos de conducta alimentaria en adolescentes de 15 a 17 años del colegio americano de barranquilla
+2026-05-13 14:45:15,947 | INFO | Fila 137 completada correctamente.
+2026-05-13 14:45:15,947 | INFO | Procesando fila 138 | Poster=137 | Título=Impacto emocional del uso de los dispositivos electrónicos en los adolescentes del Colegio Americano
+2026-05-13 14:46:49,518 | INFO | Fila 138 completada correctamente.
+2026-05-13 14:46:49,519 | INFO | Procesando fila 139 | Poster=138 | Título=La educación emocional como factor esencial en la formación integral de los jóvenes del Colegio Americano de Barranquilla.
+2026-05-13 14:48:30,763 | INFO | Fila 139 completada correctamente.
+2026-05-13 14:48:30,764 | INFO | Procesando fila 140 | Poster=139 | Título=Influencia de la procrastinación académica en el desarrollo de actividades escolares de estudiantes del colegio americano de barranquilla.
+2026-05-13 14:50:03,799 | INFO | Fila 140 completada correctamente.
+2026-05-13 14:50:03,799 | INFO | Procesando fila 141 | Poster=140 | Título=Adaptación Familiar: Retos y estrategias de afrontamiento ante la discapacidad infantil en Barranquilla.
+2026-05-13 14:51:36,479 | INFO | Fila 141 completada correctamente.
+2026-05-13 14:51:36,479 | INFO | Procesando fila 142 | Poster=141 | Título=Influencia de las redes sociales en el comportamiento de los estudiantes de bachillerato del Colegio Americano de Barranquilla
+2026-05-13 14:53:25,673 | INFO | Fila 142 completada correctamente.
+2026-05-13 14:53:25,678 | INFO | Procesando fila 143 | Poster=142 | Título=INFLUENCIA DE LA PRESIÓN SOCIAL EN LOS ESTUDIANTES DE DÉCIMO GRADO DEL INSTITUTO LA SALLE BARRANQUILLA
+2026-05-13 14:55:07,848 | INFO | Fila 143 completada correctamente.
+2026-05-13 14:55:07,848 | INFO | Procesando fila 144 | Poster=143 | Título=INFLUENCIA DE LOS PREJUICIOS Y ESTEREOTIPOS SOCIALES EN LA COTIDIANIDAD DE LOS ESTUDIANTES DE 10° GRADO DEL INSTITUTO LA SALLE BARRANQUILLA
+2026-05-13 14:56:44,014 | INFO | Fila 144 completada correctamente.
+2026-05-13 14:56:44,015 | INFO | Procesando fila 145 | Poster=144 | Título=INFLUENCIA DE CONTENIDOS AUDIOVISUALES EN LA ATENCIÓN Y ESTIMULACIÓN DE LOS ESTUDIANTES DE PRIMARIA DEL INSTITUTO LA SALLE BARRANQUILLA
+2026-05-13 14:58:30,161 | INFO | Fila 145 completada correctamente.
+2026-05-13 14:58:30,162 | INFO | Procesando fila 146 | Poster=145 | Título=Contenido consumido en Redes Sociales y Percepción sobre el desarrollo de TCA en adolescentes del Colegio de María Auxiliadora de Barranquilla
+2026-05-13 15:00:11,043 | INFO | Fila 146 completada correctamente.
+2026-05-13 15:00:11,043 | INFO | Procesando fila 147 | Poster=146 | Título=Caracterización del uso del maquillaje y autoestima corporal en estudiantes de 5° y 6° del Colegio de María Auxiliadora
+2026-05-13 15:01:56,819 | INFO | Fila 147 completada correctamente.
+2026-05-13 15:01:56,820 | INFO | Procesando fila 148 | Poster=147 | Título=Relación entre la economía y las emociones
+2026-05-13 15:03:32,386 | ERROR | ERROR en fila 148: No se encontró el proyecto en la tabla: Relación entre la economía y las emociones
+Traceback (most recent call last):
+  File "c:\Users\Investigador-2\Documents\Proyectos Desarrollo redcolsi\Programacion de posters\automatizar_redcolsi_vUtil.py", line 341, in main
+    assign_project(page, title, poster)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\Investigador-2\Documents\Proyectos Desarrollo redcolsi\Programacion de posters\automatizar_redcolsi_vUtil.py", line 236, in assign_project
+    raise ValueError(
+        f"No se encontró el proyecto en la tabla: {project_title}")
+ValueError: No se encontró el proyecto en la tabla: Relación entre la economía y las emociones
+2026-05-13 15:03:32,412 | INFO | Procesando fila 149 | Poster=148 | Título=Relación entre la regulación emocional y las conductas autolesivas en adolescentes en contexto escolar
+2026-05-13 15:05:16,288 | INFO | Fila 149 completada correctamente.
+2026-05-13 15:05:16,288 | INFO | Procesando fila 150 | Poster=149 | Título=Multilingüismo e Inteligencia Emocional
+2026-05-13 15:06:48,075 | ERROR | ERROR en fila 150: No se encontró el proyecto en la tabla: Multilingüismo e Inteligencia Emocional
+Traceback (most recent call last):
+  File "c:\Users\Investigador-2\Documents\Proyectos Desarrollo redcolsi\Programacion de posters\automatizar_redcolsi_vUtil.py", line 341, in main
+    assign_project(page, title, poster)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\Investigador-2\Documents\Proyectos Desarrollo redcolsi\Programacion de posters\automatizar_redcolsi_vUtil.py", line 236, in assign_project
+    raise ValueError(
+        f"No se encontró el proyecto en la tabla: {project_title}")
+ValueError: No se encontró el proyecto en la tabla: Multilingüismo e Inteligencia Emocional
+2026-05-13 15:06:48,076 | INFO | Procesando fila 151 | Poster=150 | Título=El Trastorno del Espectro Autista (TEA): un enfoque multifactorial entre neurodesarrollo, microbiota y funcionalidad.
+2026-05-13 15:08:24,850 | INFO | Fila 151 completada correctamente.
+2026-05-13 15:08:24,851 | INFO | Procesando fila 152 | Poster=151 | Título=Evolución y comprensión de la empatía según el desarrollo psicosocial en los estudiantes de 6° a 11° grado en el Colegio Adventista del Atlántico Max trummer.
+2026-05-13 15:10:13,625 | INFO | Fila 152 completada correctamente.
+2026-05-13 15:10:13,625 | INFO | Procesando fila 153 | Poster=152 | Título=DISEÑO DE UN PROTOTIPO DE HOLOGRAMA COMO HERRAMIENTA PEDAGÓGICA PARA FORTALECER LAS COMPETENCIAS EN QUÍMICA ORGÁNICA EN ESTUDIANTES DE UNDÉCIMO GRADO DEL INSTITUTO LA SALLE BARRANQUILLA.
+2026-05-13 15:11:55,584 | INFO | Fila 153 completada correctamente.
+2026-05-13 15:11:55,585 | INFO | Procesando fila 154 | Poster=153 | Título=Sistema integral de diagnóstico edafológico casero y gestión de enmiendas orgánicas para la optimización nutricional de jardines urbanos y escolares.
+2026-05-13 15:13:38,528 | INFO | Fila 154 completada correctamente.
+2026-05-13 15:13:38,528 | INFO | Procesando fila 155 | Poster=154 | Título=EVALUACIÓN DE PRESENCIA DE COLORANTE ALLURA RED AC EN ALIMENTOS DE CONSUMO FRECUENTE EN ESTUDIANTES DE LA BÁSICA Y MEDIA DEL INSTITUTO LA SALLE BARRANQUILLA.
+2026-05-13 15:15:24,088 | INFO | Fila 155 completada correctamente.
+2026-05-13 15:15:24,089 | INFO | Procesando fila 156 | Poster=155 | Título=Dirección de atención y transformación perspectiva mediante patronaje intencional en proyecciones audiovisuales en adolescentes de 15 a 18 años.
+2026-05-13 15:17:08,248 | INFO | Fila 156 completada correctamente.
+2026-05-13 15:17:08,248 | INFO | Procesando fila 157 | Poster=156 | Título=Cartilla interactiva en realidad aumentada para la enseñanza del RCP básico en el marco de las clases de primeros auxilios en la IED Hogar Mariano
+2026-05-13 15:18:51,539 | INFO | Fila 157 completada correctamente.
+2026-05-13 15:18:51,539 | INFO | Procesando fila 158 | Poster=157 | Título=Influencia de la informalidad laboral en la percepción de la dignidad humana en vendedores de frutas y verduras del mercado de Barranquillita.
+2026-05-13 15:20:34,304 | INFO | Fila 158 completada correctamente.
+2026-05-13 15:20:34,304 | INFO | Procesando fila 159 | Poster=158 | Título=Relación entre el consumo de narconovelas y las actitudes frente a situaciones relacionadas con la ilegalidad en jóvenes: estudio de caso en el centro comercial Viva
+2026-05-13 15:22:25,831 | INFO | Fila 159 completada correctamente.
+2026-05-13 15:22:25,831 | INFO | Procesando fila 160 | Poster=159 | Título=RAÍCES DE FE: ANÁLISIS Y PROPUESTA DE FORTALECIMIENTO DE LA CAPELLANÍA EN LAS INSTITUCIONES EDUCATIVAS ADVENTISTAS EN COLOMBIA
+2026-05-13 15:24:16,200 | INFO | Fila 160 completada correctamente.
+2026-05-13 15:24:16,201 | INFO | Procesando fila 161 | Poster=160 | Título=Evaluación del efecto de la suplementación con moringa (Moringa oleífera) sobre el rendimiento productivo de pollos de engorde durante su ciclo de crecimiento
+2026-05-13 15:26:05,554 | INFO | Fila 161 completada correctamente.
+2026-05-13 15:26:05,555 | INFO | Procesando fila 162 | Poster=161 | Título=Caimán Cienaguero: Apropiación simbólica de una tradición folclórica en el body paint para el Carnaval de la Estética en Barranquilla
+2026-05-13 15:27:44,873 | INFO | Fila 162 completada correctamente.
+2026-05-13 15:27:44,873 | INFO | Procesando fila 163 | Poster=162 | Título=El diseño editorial como herramienta gráfica para la construcción y apropiación del conocimiento y la cultura
+2026-05-13 15:29:28,786 | INFO | Fila 163 completada correctamente.
+2026-05-13 15:29:28,788 | INFO | Procesando fila 164 | Poster=163 | Título=Soy Cuerpo, género y violencia simbólica en corporalidades disidentes
+2026-05-13 15:31:14,954 | INFO | Fila 164 completada correctamente.
+2026-05-13 15:31:14,954 | INFO | Procesando fila 165 | Poster=164 | Título=Belleza Contaminada
+2026-05-13 15:33:02,706 | INFO | Fila 165 completada correctamente.
+2026-05-13 15:33:02,707 | INFO | Procesando fila 166 | Poster=165 | Título=Contracartografías sonoras: prácticas estéticas y contraculturales en la escena musical alternativa de Barranquilla
+2026-05-13 15:34:48,995 | INFO | Fila 166 completada correctamente.
+2026-05-13 15:34:48,995 | INFO | Procesando fila 167 | Poster=166 | Título=Eco- Statement Fashion Film
+2026-05-13 15:36:35,258 | INFO | Fila 167 completada correctamente.
+2026-05-13 15:36:35,258 | INFO | Procesando fila 168 | Poster=167 | Título=“¿Corcoveas? una tradición heredada a mi piel”
+2026-05-13 15:38:14,769 | INFO | Fila 168 completada correctamente.
+2026-05-13 15:38:14,770 | INFO | Procesando fila 169 | Poster=168 | Título=El Carnaval se viste de Gala: caracterización de los espectáculos de coronación y lecturas del bando de las reinas del Carnaval de Barranquilla desde el año 2000 al 2026
+2026-05-13 15:40:02,111 | INFO | Fila 169 completada correctamente.
+2026-05-13 15:40:02,112 | INFO | Procesando fila 170 | Poster=169 | Título=EL CARNAVAL SIGUE: una propuesta pedagógica y de intervención comunitaria para la apropiación activa del patrimonio cultural en la infancia de el municipio de Sabanagrande/ Atlántico
+2026-05-13 15:41:44,688 | INFO | Fila 170 completada correctamente.
+2026-05-13 15:41:44,689 | INFO | Procesando fila 171 | Poster=170 | Título=“Rodillones: identidad de un pueblo a la orilla del Magdalena
+2026-05-13 15:43:29,205 | INFO | Fila 171 completada correctamente.
+2026-05-13 15:43:29,205 | INFO | Procesando fila 172 | Poster=171 | Título=“Plumas de Ocaso”
+2026-05-13 15:45:09,265 | INFO | Fila 172 completada correctamente.
+2026-05-13 15:45:09,269 | INFO | Procesando fila 173 | Poster=172 | Título=MetaCuerpo. INVESTIGACION CREACION
+2026-05-13 15:46:54,135 | INFO | Fila 173 completada correctamente.
+2026-05-13 15:46:54,135 | INFO | Procesando fila 174 | Poster=173 | Título=“El Eco del Vacío”
+2026-05-13 15:48:47,131 | INFO | Fila 174 completada correctamente.
+2026-05-13 15:48:47,131 | INFO | Procesando fila 175 | Poster=174 | Título=ESTADO DE LA DANZA EN LAS ISLAS DE SAN ANDRÉS Y PROVIDENCIA EN EL SIGLO XXI
+2026-05-13 15:50:38,963 | INFO | Fila 175 completada correctamente.
+2026-05-13 15:50:38,963 | INFO | Procesando fila 176 | Poster=175 | Título=Variación de /-s/ en los migrantes paisas de Barranquilla
+2026-05-13 15:52:16,730 | INFO | Fila 176 completada correctamente.
+2026-05-13 15:52:16,731 | INFO | Procesando fila 177 | Poster=176 | Título=Variación de la /s/ en la comunidad de habla cartagenera inmigrante en Barranquilla
+2026-05-13 15:53:51,624 | INFO | Fila 177 completada correctamente.
+2026-05-13 15:53:51,624 | INFO | Procesando fila 178 | Poster=177 | Título=Caracterización del habla de los jóvenes de nivel socioeconómico bajo en Barranquilla.
+2026-05-13 15:55:34,678 | INFO | Fila 178 completada correctamente.
+2026-05-13 15:55:34,678 | INFO | Procesando fila 179 | Poster=178 | Título=Estrategia didáctica visual-bilingüe para fortalecer la escritura del español como segunda lengua en estudiantes sordos universitarios de la Universidad del Atlántico
+2026-05-13 15:57:25,012 | INFO | Fila 179 completada correctamente.
+2026-05-13 15:57:25,013 | INFO | Procesando fila 180 | Poster=179 | Título=REVISIÓN CRÍTICA SOBRE LA ENSEÑANZA DEL ESPAÑOL ESCRITO COMO L2 EN ESTUDIANTES SORDOS: ENFOQUES, MÉTODOS Y ESTRATEGIAS
+2026-05-13 15:59:10,611 | INFO | Fila 180 completada correctamente.
+2026-05-13 15:59:10,612 | INFO | Procesando fila 181 | Poster=180 | Título=El habla como factor distintivo de las clases sociales en estudiantes de la Universidad del Atlántico
+2026-05-13 16:00:50,782 | INFO | Fila 181 completada correctamente.
+2026-05-13 16:00:50,782 | INFO | Procesando fila 182 | Poster=181 | Título=Acercamiento al discurso en el teatro de la violencia en Colombia: ethos, memoria y justicia
+2026-05-13 16:02:26,878 | INFO | Fila 182 completada correctamente.
+2026-05-13 16:02:26,878 | INFO | Procesando fila 183 | Poster=182 | Título=Integración de la realidad aumentada en el aula de inglés como lengua extranjera: efectos en la adquisición de vocabulario entre los alumnos de nivel B1 de una escuela de idiomas
+2026-05-13 16:04:08,144 | INFO | Fila 183 completada correctamente.
+2026-05-13 16:04:08,145 | INFO | Procesando fila 184 | Poster=183 | Título=“Expresiones musicales pianísticas del patrimonio Cultural del Atlántico-Colombia y su impacto social”
+2026-05-13 16:05:44,734 | INFO | Fila 184 completada correctamente.
+2026-05-13 16:05:44,734 | INFO | Procesando fila 185 | Poster=184 | Título=Ejercicios de técnica vocal para el nivel inicial a partir de canciones del género Vallenato
+2026-05-13 16:07:23,585 | INFO | Fila 185 completada correctamente.
+2026-05-13 16:07:23,585 | INFO | Procesando fila 186 | Poster=185 | Título=LUTEA: DESARROLLO DE UN ECOSISTEMA MÓVIL PARA LA OPTIMIZACIÓN DEL SEGUIMIENTO Y LA AUTOGESTIÓN DE PACIENTES DIAGNOSTICADAS CON SÍNDROME DE OVARIO POLIQUÍSTICO.
+2026-05-13 16:09:02,322 | INFO | Fila 186 completada correctamente.
+2026-05-13 16:09:02,323 | INFO | Procesando fila 187 | Poster=186 | Título=DISEÑO DE ESTRATEGIAS EDUCATIVAS MEDIADAS POR LAS TECNOLOGÍAS DE LA INFORMACIÓN Y LA COMUNICACIÓN (TIC) PARA LA PREVENCIÓN DEL DENGUE EN LA COMUNIDAD ESCOLAR DE LA INSTITUCIÓN EDUCATIVA TÉCNICA FRANCISCO DE PAULA SANTANDER DE GALAPA.
+2026-05-13 16:10:40,543 | INFO | Fila 187 completada correctamente.
+2026-05-13 16:10:40,543 | INFO | Procesando fila 188 | Poster=187 | Título=LA PRENSA EN LA ESCUELA: UNA MIRADA TRANSVERSAL DE LA COMUNICACIÓN
+2026-05-13 16:12:22,051 | INFO | Fila 188 completada correctamente.
+2026-05-13 16:12:22,051 | INFO | Procesando fila 189 | Poster=188 | Título=VALORACIÓN DE LA PINTURA LATINOAMERICANA Y SU IMPACTO EN LA IDENTIDAD CULTURAL ESTUDIANTIL.
+2026-05-13 16:13:58,568 | INFO | Fila 189 completada correctamente.
+2026-05-13 16:13:58,569 | INFO | Procesando fila 190 | Poster=189 | Título=ALFABETIZACIÓN MEDIÁTICA E INTERFAZ DE RECOMENDACIÓN DELIBERATIVA: ESTRATEGIAS CONTRA LA POLARIZACIÓN POLÍTICA EN COLOMBIA
+2026-05-13 16:15:49,050 | INFO | Fila 190 completada correctamente.
+2026-05-13 16:15:50,163 | INFO | Proceso finalizado. Archivo actualizado: C:\Users\Investigador-2\Documents\Proyectos Desarrollo redcolsi\Programacion de posters\REDCOLSI_2026_Asignacion_resultado.xlsx
