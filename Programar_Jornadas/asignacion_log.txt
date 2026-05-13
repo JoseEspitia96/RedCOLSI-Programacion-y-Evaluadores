@@ -1,0 +1,45 @@
+Esperando 15 segundos para que la plataforma termine de cargar...
+Pestaña 'Proyectos inscritos' abierta correctamente.
+Fila 2: proyecto 18374 -> evaluador DANIEL BOLIVAR PIMIENTO
+Fila 2: OK
+Fila 3: proyecto 14626 -> evaluador DANIEL BOLIVAR PIMIENTO
+Fila 3: TIMEOUT al procesar 14626 -> DANIEL BOLIVAR PIMIENTO: Locator.wait_for: Timeout 60000ms exceeded.
+Call log:
+  - waiting for get_by_role("button", name="➕") to be visible
+
+Fila 4: proyecto 14625 -> evaluador DANIEL BOLIVAR PIMIENTO
+Fila 4: ERROR al procesar 14625 -> DANIEL BOLIVAR PIMIENTO: Locator.wait_for: Target page, context or browser has been closed
+Call log:
+  - waiting for get_by_role("button", name="➕") to be visible
+
+Proceso finalizado.
+Esperando 15 segundos para que la plataforma termine de cargar...
+Pestaña 'Proyectos inscritos' abierta correctamente.
+Fila 2: proyecto 18374 -> evaluador DANIEL BOLIVAR PIMIENTO
+Fila 2: OK
+Fila 3: proyecto 14626 -> evaluador DANIEL BOLIVAR PIMIENTO
+Fila 3: ERROR al procesar 14626 -> DANIEL BOLIVAR PIMIENTO: Locator.wait_for: Target page, context or browser has been closed
+Call log:
+  - waiting for get_by_role("button", name="➕") to be visible
+
+Fila 4: proyecto 14625 -> evaluador DANIEL BOLIVAR PIMIENTO
+Fila 4: ERROR al procesar 14625 -> DANIEL BOLIVAR PIMIENTO: Locator.wait_for: Target page, context or browser has been closed
+Proceso finalizado.
+Esperando 15 segundos para que la plataforma termine de cargar...
+Pestaña 'Proyectos inscritos' abierta correctamente.
+Fila 2: proyecto 18374 -> evaluador DANIEL BOLIVAR PIMIENTO
+Fila 2: OK
+Fila 3: proyecto 14626 -> evaluador DANIEL BOLIVAR PIMIENTO
+Fila 3: OK
+Fila 4: proyecto 14625 -> evaluador DANIEL BOLIVAR PIMIENTO
+Fila 4: OK
+Proceso finalizado.
+Esperando 15 segundos para que la plataforma termine de cargar...
+Pestaña 'Proyectos inscritos' abierta correctamente.
+Fila 2: proyecto 18374 -> evaluador DANIEL BOLIVAR PIMIENTO
+Fila 2: OK
+Fila 3: proyecto 14626 -> evaluador DANIEL BOLIVAR PIMIENTO
+Fila 3: OK
+Fila 4: proyecto 14625 -> evaluador DANIEL BOLIVAR PIMIENTO
+Fila 4: ERROR al procesar 14625 -> DANIEL BOLIVAR PIMIENTO: Locator.fill: Target page, context or browser has been closed
+Proceso finalizado.
